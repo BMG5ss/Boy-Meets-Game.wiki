@@ -2,5 +2,5 @@
  
 
 
-**``````**This website is used for knowing all the new uploads of the Boy Meets Game channel
+****This website is used for knowing all the new uploads of the Boy Meets Game channel
 and i will also tell my opinion about everything going around.****
